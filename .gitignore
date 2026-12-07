@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# Logs / run artifacts produced by the training scripts
+logs*/
+wandb/
+*.log
+
+# Local virtualenvs / editors
+.venv/
+venv/
+.vscode/
+.idea/

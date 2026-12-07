@@ -1,0 +1,28 @@
+matplotlib
+pandas
+torch
+numpy
+torchvision
+tqdm
+scikit-image
+scikit-learn
+scipy
+Pillow
+loralib
+calflops
+transformers
+datasets
+evaluate
+wandb
+
+# Required by the Qwen / ChemRxnPred (text) pipeline and by the vendored
+# custom_peft/ package (a modified fork of HuggingFace PEFT, see
+# custom_peft/README_VENDORED.md)
+peft
+accelerate
+bitsandbytes
+huggingface_hub
+safetensors
+packaging
+attrs
+rdkit
